@@ -34,9 +34,11 @@ body{
     /* background: color image repeat position/size;*/
     background: var(--bg-url) no-repeat top center / cover;
     color: var(--text-color);
+    height: 100vh;
 }
 #container{
-    width: 360px;
+    width: 100%;
+    max-width: 588px;
     margin: 56px auto 0px;
     padding: 0px 24px;
 }
@@ -163,4 +165,13 @@ footer{
     text-align: center;
 
     font-size: 14px;
+}
+
+@media (min-width:700px){
+    :root{
+        --bg-url: url("assets/images/bg-desktop.jpg");
+    }
+    .light{
+        --bg-url: url("assets/images/bg-desktop-light.jpg");
+    }
 }
