@@ -2,7 +2,7 @@
 
 Agregador de links para usar como cartão de visitas online, desenvolvido como parte do programa de ensino de tecnologias web da **Rocketseat**.
 
-## gitTecnologias
+## Tecnologias
 
 Esse projeto foi desenvolvido com as seguintes tecnologias:
 
